@@ -63,23 +63,23 @@ const Services = () => {
                         </div>
 
                         {/* 4. GST Registration */}
-                        <div className="catalog-action-card featured">
-                            <div className="catalog-badge">NEW SERVICE</div>
+                        <div className="catalog-action-card highlighted">
+                            <div className="card-top-tag new-tag">New Service</div>
                             <div className="catalog-icon">📑</div>
                             <h3>GST Registration</h3>
                             <p>New GST registration for proprietorship, partnership, and corporate entities with fast jurisdictional approval.</p>
-                            <Link to="/gst-registration" className="btn-catalog-action primary">
+                            <Link to="/services/gst-registration" className="btn-catalog-action accent">
                                 Apply for GST Registration →
                             </Link>
                         </div>
 
                         {/* 5. GST Filing */}
-                        <div className="catalog-action-card featured">
-                            <div className="catalog-badge">NEW SERVICE</div>
+                        <div className="catalog-action-card highlighted">
+                            <div className="card-top-tag new-tag">New Service</div>
                             <div className="catalog-icon">📈</div>
                             <h3>GST Monthly & Annual Filing</h3>
                             <p>Monthly GSTR-1, GSTR-3B filings, input tax credit reconciliation, and GSTR-9 annual compliance.</p>
-                            <Link to="/gst-return-filing" className="btn-catalog-action primary">
+                            <Link to="/services/gst-return-filing" className="btn-catalog-action accent">
                                 File GST Return →
                             </Link>
                         </div>
