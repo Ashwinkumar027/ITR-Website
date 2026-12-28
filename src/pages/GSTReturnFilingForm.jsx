@@ -95,7 +95,7 @@ export default function GSTReturnFilingForm() {
   const attachedCount = isNilReturn ? 0 : Object.values(files).filter(Boolean).length;
 
   return (
-    <div className="huf-page-container">
+    <div className="huf-page-container" style={{ paddingTop: "96px" }}>
       <div className="huf-wrapper">
         <div className="huf-header-bar">
           <div className="huf-breadcrumb">
@@ -201,9 +201,9 @@ export default function GSTReturnFilingForm() {
             <div className="huf-section-box">
               <h2 className="huf-section-title">3. Sales & Purchase Registers</h2>
               <div className="huf-form-grid">
-                <FileUploadWithPreview label="Sales Register / Invoices" file={files.sales_register_file} onFileSelect={(f) => setFiles((p) => ({ ...p, sales_register_file: f }))} />
-                <FileUploadWithPreview label="Purchase Register / ITC Summary" file={files.purchase_register_file} onFileSelect={(f) => setFiles((p) => ({ ...p, purchase_register_file: f }))} />
-                <FileUploadWithPreview label="Bank Statement (Optional)" file={files.bank_statement_file} onFileSelect={(f) => setFiles((p) => ({ ...p, bank_statement_file: f }))} />
+                <FileUploadWithPreview id="gst-sales-upload" label="Sales Register / Invoices" file={files.sales_register_file} onChange={(f) => setFiles((p) => ({ ...p, sales_register_file: f }))} />
+                <FileUploadWithPreview id="gst-purchase-upload" label="Purchase Register / ITC Summary" file={files.purchase_register_file} onChange={(f) => setFiles((p) => ({ ...p, purchase_register_file: f }))} />
+                <FileUploadWithPreview id="gst-bank-stmt-upload" label="Bank Statement (Optional)" file={files.bank_statement_file} onChange={(f) => setFiles((p) => ({ ...p, bank_statement_file: f }))} />
               </div>
             </div>
           )}

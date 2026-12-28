@@ -98,7 +98,7 @@ export default function GSTRegistrationForm() {
   const attachedCount = Object.values(files).filter(Boolean).length;
 
   return (
-    <div className="huf-page-container">
+    <div className="huf-page-container" style={{ paddingTop: "96px" }}>
       <div className="huf-wrapper">
         <div className="huf-header-bar">
           <div className="huf-breadcrumb">
@@ -211,10 +211,10 @@ export default function GSTRegistrationForm() {
           <div className="huf-section-box">
             <h2 className="huf-section-title">3. Document Attachments</h2>
             <div className="huf-form-grid">
-              <FileUploadWithPreview label="Upload PAN Card" file={files.pan_card_file} onFileSelect={(f) => setFiles((p) => ({ ...p, pan_card_file: f }))} />
-              <FileUploadWithPreview label="Upload Aadhaar Card" file={files.aadhaar_card_file} onFileSelect={(f) => setFiles((p) => ({ ...p, aadhaar_card_file: f }))} />
-              <FileUploadWithPreview label="Premises Proof (EB Bill / Rent Agreement / NOC)" file={files.premises_proof_file} onFileSelect={(f) => setFiles((p) => ({ ...p, premises_proof_file: f }))} />
-              <FileUploadWithPreview label="Bank Proof (Cancelled Cheque / Passbook)" file={files.bank_proof_file} onFileSelect={(f) => setFiles((p) => ({ ...p, bank_proof_file: f }))} />
+              <FileUploadWithPreview id="gst-pan-upload" label="Upload PAN Card" file={files.pan_card_file} onChange={(f) => setFiles((p) => ({ ...p, pan_card_file: f }))} />
+              <FileUploadWithPreview id="gst-aadhaar-upload" label="Upload Aadhaar Card" file={files.aadhaar_card_file} onChange={(f) => setFiles((p) => ({ ...p, aadhaar_card_file: f }))} />
+              <FileUploadWithPreview id="gst-premises-upload" label="Premises Proof (EB Bill / Rent Agreement / NOC)" file={files.premises_proof_file} onChange={(f) => setFiles((p) => ({ ...p, premises_proof_file: f }))} />
+              <FileUploadWithPreview id="gst-bank-upload" label="Bank Proof (Cancelled Cheque / Passbook)" file={files.bank_proof_file} onChange={(f) => setFiles((p) => ({ ...p, bank_proof_file: f }))} />
             </div>
           </div>
 
