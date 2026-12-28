@@ -63,8 +63,8 @@ const FileUploadWithPreview = ({
             </label>
 
             {!file ? (
-                <div 
-                    className="file-dropzone" 
+                <div
+                    className="file-dropzone"
                     onClick={() => document.getElementById(inputId).click()}
                 >
                     <input

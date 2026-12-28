@@ -22,6 +22,8 @@ import Section11 from './sections/Section11';
 import ITRSuccess from './pages/ITRSuccess';
 import HUFForm from './pages/HUFForm';
 import PartnershipForm from './pages/PartnershipForm';
+import GSTRegistrationForm from './pages/GSTRegistrationForm';
+import GSTReturnFilingForm from './pages/GSTReturnFilingForm';
 
 /**
  * AppContent handles the conditional rendering of Navbar/Footer
@@ -49,6 +51,10 @@ const AppContent = () => {
                 <Route path="/huf-creation" element={<HUFForm />} />
                 <Route path="/services/partnership-registration" element={<PartnershipForm />} />
                 <Route path="/partnership-registration" element={<PartnershipForm />} />
+                <Route path="/services/gst-registration" element={<GSTRegistrationForm />} />
+                <Route path="/gst-registration" element={<GSTRegistrationForm />} />
+                <Route path="/services/gst-return-filing" element={<GSTReturnFilingForm />} />
+                <Route path="/gst-return-filing" element={<GSTReturnFilingForm />} />
 
                 {/* ITR Filing Routes - Integrated */}
                 <Route path="/itr-filing" element={<Section1 />} />
@@ -64,6 +70,7 @@ const AppContent = () => {
                 <Route path="/section-10" element={<Section10 />} />
                 <Route path="/section-11" element={<Section11 />} />
                 <Route path="/success/:submissionId?" element={<ITRSuccess />} />
+                <Route path="/itr-success" element={<ITRSuccess />} />
             </Routes>
 
             {!isITRRoute && <WhatsAppSupport />}
