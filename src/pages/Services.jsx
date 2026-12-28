@@ -63,23 +63,25 @@ const Services = () => {
                         </div>
 
                         {/* 4. GST Registration */}
-                        <div className="catalog-action-card">
+                        <div className="catalog-action-card featured">
+                            <div className="catalog-badge">NEW SERVICE</div>
                             <div className="catalog-icon">📑</div>
                             <h3>GST Registration</h3>
                             <p>New GST registration for proprietorship, partnership, and corporate entities with fast jurisdictional approval.</p>
-                            <a href="https://wa.me/919446416175?text=Hi%2C%20I%20am%20interested%20in%20GST%20Registration" target="_blank" rel="noopener noreferrer" className="btn-catalog-action secondary">
-                                Inquire on WhatsApp →
-                            </a>
+                            <Link to="/gst-registration" className="btn-catalog-action primary">
+                                Apply for GST Registration →
+                            </Link>
                         </div>
 
                         {/* 5. GST Filing */}
-                        <div className="catalog-action-card">
+                        <div className="catalog-action-card featured">
+                            <div className="catalog-badge">NEW SERVICE</div>
                             <div className="catalog-icon">📈</div>
                             <h3>GST Monthly & Annual Filing</h3>
                             <p>Monthly GSTR-1, GSTR-3B filings, input tax credit reconciliation, and GSTR-9 annual compliance.</p>
-                            <a href="https://wa.me/919446416175?text=Hi%2C%20I%20am%20interested%20in%20GST%20Filing" target="_blank" rel="noopener noreferrer" className="btn-catalog-action secondary">
-                                Inquire on WhatsApp →
-                            </a>
+                            <Link to="/gst-return-filing" className="btn-catalog-action primary">
+                                File GST Return →
+                            </Link>
                         </div>
 
                         {/* 6. Tax Advisory */}
