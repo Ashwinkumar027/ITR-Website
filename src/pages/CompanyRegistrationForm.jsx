@@ -248,6 +248,7 @@ export default function CompanyRegistrationForm() {
           </div>
 
           <div className="huf-form-actions">
+            <Link to="/services" className="btn-huf-danger">Cancel</Link>
             <button type="submit" className="btn-huf-primary">Review & Submit Company Registration →</button>
           </div>
         </form>

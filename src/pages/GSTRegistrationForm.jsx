@@ -219,6 +219,7 @@ export default function GSTRegistrationForm() {
           </div>
 
           <div className="huf-form-actions">
+            <Link to="/services" className="btn-huf-danger">Cancel</Link>
             <button type="submit" className="btn-huf-primary">Review & Submit GST Registration →</button>
           </div>
         </form>
