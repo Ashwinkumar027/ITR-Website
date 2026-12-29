@@ -406,3 +406,65 @@
     background: #f1f5f9;
     color: #0f172a;
 }
+
+
+/* Global Mobile-Friendly & Responsive Rules for All Service Forms */
+.huf-wrapper {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 16px 48px;
+}
+
+.huf-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.huf-input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.huf-input-group.full-width {
+    grid-column: 1 / -1;
+}
+
+.huf-input-group input,
+.huf-input-group select,
+.huf-input-group textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 15px;
+    min-height: 44px;
+    box-sizing: border-box;
+}
+
+@media (max-width: 768px) {
+    .huf-page-container {
+        padding-top: 84px !important;
+    }
+
+    .huf-title-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .huf-form-card {
+        padding: 16px !important;
+    }
+
+    .huf-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .btn-huf-primary {
+        width: 100%;
+        min-height: 48px;
+        font-size: 16px;
+    }
+}
