@@ -201,8 +201,7 @@ export default function GSTRegistrationForm() {
                 <label>Mobile Number *</label>
                 <input name="mobile" value={form.mobile} onChange={handleChange} required />
               </div>
-              <div className="huf-input-group">
-                <label>Assigned Sales RM</label>
+              <div className="huf-input-group full-width">
                 <SalesRMSearch selectedRM={salesRM} onSelectRM={setSalesRM} />
               </div>
             </div>
