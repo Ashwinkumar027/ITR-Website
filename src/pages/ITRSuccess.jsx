@@ -1,9 +1,11 @@
 import React, { useEffect } from "react";
-import { Link, useParams } from "react-router-dom";
+import { Link, useParams, useLocation } from "react-router-dom";
 import "./ITRSuccess.css";
 
 const ITRSuccess = () => {
     const { submissionId } = useParams();
+    const location = useLocation();
+    const serviceName = location.state?.serviceName || "Service";
     // Scroll to top on mount
     useEffect(() => {
         window.scrollTo(0, 0);
@@ -27,7 +29,7 @@ const ITRSuccess = () => {
                 <h1 className="success-title">Submission Successful!</h1>
 
                 <div className="info-highlight">
-                    <h2 className="info-title">Your ITR Information Has Been Received</h2>
+                    <h2 className="info-title">Your {serviceName} Application Has Been Received</h2>
                     <p className="info-text">
                         Thank you for choosing <strong>Aionion Advisory</strong>.
                         We've received your filing details. Our tax experts will begin reviewing

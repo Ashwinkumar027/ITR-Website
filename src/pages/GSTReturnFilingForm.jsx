@@ -4,9 +4,8 @@ import RMBadge from "../components/RMBadge";
 import SalesRMSearch from "../components/SalesRMSearch";
 import PreConfirmationModal from "../components/PreConfirmationModal";
 import FileUploadWithPreview from "../components/FileUploadWithPreview";
+import { API_BASE_URL } from "../api";
 import "./HUFForm.css";
-
-const API_BASE = import.meta.env.VITE_API_BASE_URL || "";
 const GSTIN_REGEX = /^[0-9]{2}[A-Z]{5}[0-9]{4}[A-Z]{1}[1-9A-Z]{1}Z[0-9A-Z]{1}$/;
 
 export default function GSTReturnFilingForm() {
@@ -74,16 +73,18 @@ export default function GSTReturnFilingForm() {
         });
       }
 
-      const res = await fetch(`${API_BASE}/api/method/payu_frappe.api.submit_gst_return_filing`, {
+      const res = await fetch(`${API_BASE_URL}/api/method/payu_frappe.api.submit_gst_return_filing`, {
         method: "POST",
         body: fd,
       });
-      const data = await res.json();
+      const text = await res.text();
+      let data = {};
+      try { data = JSON.parse(text); } catch { throw new Error("Server returned an unexpected response. Please verify Frappe UAT is updated."); }
       if (!res.ok || data.message?.status === "error") {
-        throw new Error(data.message?.message || "Submission failed");
+        throw new Error(data.message?.message || data.exception || "Submission failed");
       }
       setIsReviewOpen(false);
-      navigate(`/success/${data.message?.name || "submitted"}`);
+      navigate(`/success/${data.message?.name || "submitted"}`, { state: { serviceName: "GST Return Filing" } });
     } catch (err) {
       setError(err.message || "Failed to submit GST Return Filing.");
       setIsReviewOpen(false);

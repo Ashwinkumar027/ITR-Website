@@ -4,9 +4,8 @@ import RMBadge from "../components/RMBadge";
 import SalesRMSearch from "../components/SalesRMSearch";
 import PreConfirmationModal from "../components/PreConfirmationModal";
 import FileUploadWithPreview from "../components/FileUploadWithPreview";
+import { API_BASE_URL } from "../api";
 import "./HUFForm.css";
-
-const API_BASE = import.meta.env.VITE_API_BASE_URL || "";
 
 const INDIAN_STATES = [
   "Tamil Nadu", "Karnataka", "Maharashtra", "Delhi", "Telangana", "Andhra Pradesh",
@@ -97,16 +96,18 @@ export default function CompanyRegistrationForm() {
         if (f) fd.append(k, f);
       });
 
-      const res = await fetch(`${API_BASE}/api/method/payu_frappe.api.submit_company_registration`, {
+      const res = await fetch(`${API_BASE_URL}/api/method/payu_frappe.api.submit_company_registration`, {
         method: "POST",
         body: fd,
       });
-      const data = await res.json();
+      const text = await res.text();
+      let data = {};
+      try { data = JSON.parse(text); } catch { throw new Error("Server returned an unexpected response. Please verify Frappe UAT is updated."); }
       if (!res.ok || data.message?.status === "error") {
-        throw new Error(data.message?.message || "Submission failed");
+        throw new Error(data.message?.message || data.exception || "Submission failed");
       }
       setIsReviewOpen(false);
-      navigate(`/success/${data.message?.name || "submitted"}`);
+      navigate(`/success/${data.message?.name || "submitted"}`, { state: { serviceName: "Company Registration" } });
     } catch (err) {
       setError(err.message || "Failed to submit Company Registration.");
       setIsReviewOpen(false);
