@@ -24,6 +24,8 @@ import HUFForm from './pages/HUFForm';
 import PartnershipForm from './pages/PartnershipForm';
 import GSTRegistrationForm from './pages/GSTRegistrationForm';
 import GSTReturnFilingForm from './pages/GSTReturnFilingForm';
+import CompanyRegistrationForm from './pages/CompanyRegistrationForm';
+import TaxAdvisoryForm from './pages/TaxAdvisoryForm';
 
 /**
  * AppContent handles the conditional rendering of Navbar/Footer
@@ -55,6 +57,10 @@ const AppContent = () => {
                 <Route path="/gst-registration" element={<GSTRegistrationForm />} />
                 <Route path="/services/gst-return-filing" element={<GSTReturnFilingForm />} />
                 <Route path="/gst-return-filing" element={<GSTReturnFilingForm />} />
+                <Route path="/services/company-registration" element={<CompanyRegistrationForm />} />
+                <Route path="/company-registration" element={<CompanyRegistrationForm />} />
+                <Route path="/services/tax-advisory" element={<TaxAdvisoryForm />} />
+                <Route path="/tax-advisory" element={<TaxAdvisoryForm />} />
 
                 {/* ITR Filing Routes - Integrated */}
                 <Route path="/itr-filing" element={<Section1 />} />

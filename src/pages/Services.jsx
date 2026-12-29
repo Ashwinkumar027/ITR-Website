@@ -85,23 +85,25 @@ const Services = () => {
                         </div>
 
                         {/* 6. Tax Advisory */}
-                        <div className="catalog-action-card">
+                        <div className="catalog-action-card highlighted">
+                            <div className="card-top-tag new-tag">New Service</div>
                             <div className="catalog-icon">💡</div>
                             <h3>Strategic Tax Advisory</h3>
                             <p>Advanced tax planning for high-net-worth individuals, business restructuring, capital gains, and trust taxation.</p>
-                            <a href="https://wa.me/919446416175?text=Hi%2C%20I%20am%20interested%20in%20Tax%20Advisory" target="_blank" rel="noopener noreferrer" className="btn-catalog-action secondary">
-                                Inquire on WhatsApp →
-                            </a>
+                            <Link to="/services/tax-advisory" className="btn-catalog-action accent">
+                                Book Tax Advisory →
+                            </Link>
                         </div>
 
                         {/* 7. Company Registration */}
-                        <div className="catalog-action-card">
+                        <div className="catalog-action-card highlighted">
+                            <div className="card-top-tag new-tag">New Service</div>
                             <div className="catalog-icon">🏢</div>
                             <h3>Company Registration (Pvt Ltd / LLP)</h3>
                             <p>Incorporate a Private Limited, LLP, or One Person Company with MCA, DIN, DSC, and MOA/AOA filing.</p>
-                            <a href="https://wa.me/919446416175?text=Hi%2C%20I%20am%20interested%20in%20Company%20Registration" target="_blank" rel="noopener noreferrer" className="btn-catalog-action secondary">
-                                Inquire on WhatsApp →
-                            </a>
+                            <Link to="/services/company-registration" className="btn-catalog-action accent">
+                                Register Company →
+                            </Link>
                         </div>
 
                         {/* 8. Book Keeping Services */}
