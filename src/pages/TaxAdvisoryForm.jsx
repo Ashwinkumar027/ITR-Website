@@ -195,15 +195,16 @@ export default function TaxAdvisoryForm() {
         onClose={() => setIsReviewOpen(false)}
         onConfirm={handleConfirmSubmit}
         loading={loading}
-        serviceName="Strategic Tax Advisory"
-        summaryData={[
-          { label: "Category", value: form.advisory_category },
-          { label: "Urgency", value: form.urgency_level },
-          { label: "Preferred Slot", value: `${form.preferred_consultation_date || "Flexible"} (${form.preferred_time_slot})` },
-          { label: "Contact", value: `${form.contact_name} (${form.mobile})` },
-          { label: "Assigned Sales RM", value: salesRM ? salesRM.full_name : "Auto-Assign" },
-          { label: "Documents Attached", value: `${attachedCount} file(s)` },
-        ]}
+        serviceTitle="Strategic Tax Advisory"
+        applicantData={{
+          fullName: form.contact_name,
+          mobile: form.mobile,
+          email: form.email,
+          pan: form.pan_number || "—",
+          natureOfBusiness: `${form.advisory_category} • ${form.urgency_level} • Slot: ${form.preferred_consultation_date || "Flexible"} (${form.preferred_time_slot})`,
+        }}
+        filesCount={attachedCount}
+        salesRM={salesRM}
       />
     </div>
   );

@@ -258,16 +258,21 @@ export default function CompanyRegistrationForm() {
         onClose={() => setIsReviewOpen(false)}
         onConfirm={handleConfirmSubmit}
         loading={loading}
-        serviceName="Company Registration"
-        summaryData={[
-          { label: "Entity Type", value: form.entity_type },
-          { label: "Proposed Name 1", value: form.proposed_name_1 },
-          { label: "State", value: form.registered_office_state },
-          { label: "Directors Count", value: `${directors.filter((d) => d.director_name.trim()).length}` },
-          { label: "Contact", value: `${form.contact_name} (${form.mobile})` },
-          { label: "Assigned Sales RM", value: salesRM ? salesRM.full_name : "Auto-Assign" },
-          { label: "Documents Attached", value: `${attachedCount} file(s)` },
-        ]}
+        serviceTitle="Company Registration"
+        applicantData={{
+          fullName: `${form.proposed_name_1} (${form.contact_name})`,
+          mobile: form.mobile,
+          email: form.email,
+          pan: directors[0]?.pan_number || "—",
+          natureOfBusiness: `${form.entity_type} • ${form.registered_office_state} • Capital: ₹${form.authorized_capital}`,
+        }}
+        members={directors.filter((d) => d.director_name.trim()).map((d) => ({
+          name: d.director_name,
+          relationship: `Director (${d.shareholding_percent || 0}% Share)`,
+          pan: d.pan_number,
+        }))}
+        filesCount={attachedCount}
+        salesRM={salesRM}
       />
     </div>
   );

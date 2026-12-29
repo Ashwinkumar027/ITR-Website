@@ -229,16 +229,16 @@ export default function GSTRegistrationForm() {
         onClose={() => setIsReviewOpen(false)}
         onConfirm={handleConfirmSubmit}
         loading={loading}
-        serviceName="GST Registration"
-        summaryData={[
-          { label: "Legal Business Name", value: form.legal_business_name },
-          { label: "PAN Number", value: form.pan_number },
-          { label: "Business State", value: form.business_state },
-          { label: "Turnover Slab", value: form.estimated_annual_turnover_slab },
-          { label: "Contact", value: `${form.contact_name} (${form.mobile})` },
-          { label: "Assigned Sales RM", value: salesRM ? salesRM.full_name : "Auto-Assign" },
-          { label: "Documents Attached", value: `${attachedCount} file(s)` },
-        ]}
+        serviceTitle="GST Registration"
+        applicantData={{
+          fullName: `${form.legal_business_name} (${form.contact_name})`,
+          mobile: form.mobile,
+          email: form.email,
+          pan: form.pan_number,
+          natureOfBusiness: `${form.constitution_of_business} • ${form.business_state} • ${form.estimated_annual_turnover_slab}`,
+        }}
+        filesCount={attachedCount}
+        salesRM={salesRM}
       />
     </div>
   );

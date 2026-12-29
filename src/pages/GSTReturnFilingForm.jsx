@@ -219,16 +219,16 @@ export default function GSTReturnFilingForm() {
         onClose={() => setIsReviewOpen(false)}
         onConfirm={handleConfirmSubmit}
         loading={loading}
-        serviceName="GST Return Filing"
-        summaryData={[
-          { label: "GSTIN", value: form.gstin },
-          { label: "Legal Name", value: form.legal_name },
-          { label: "Return Type", value: `${form.return_type} (${form.return_period})` },
-          { label: "Turnover Bucket", value: form.turnover_bucket },
-          { label: "Contact", value: `${form.contact_name} (${form.mobile})` },
-          { label: "Assigned Sales RM", value: salesRM ? salesRM.full_name : "Auto-Assign" },
-          { label: "Documents Attached", value: isNilReturn ? "Nil Return (None)" : `${attachedCount} file(s)` },
-        ]}
+        serviceTitle="GST Return Filing"
+        applicantData={{
+          fullName: `${form.legal_name} (${form.contact_name})`,
+          mobile: form.mobile,
+          email: form.email,
+          pan: form.gstin,
+          natureOfBusiness: `${form.return_type} • ${form.return_period} • ${form.turnover_bucket}`,
+        }}
+        filesCount={attachedCount}
+        salesRM={salesRM}
       />
     </div>
   );

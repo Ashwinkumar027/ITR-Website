@@ -6,7 +6,7 @@ const PreConfirmationModal = ({
     onClose,
     onConfirm,
     serviceTitle,
-    applicantData,
+    applicantData = {},
     members = [],
     filesCount = 0,
     salesRM = null,
