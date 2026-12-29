@@ -8,7 +8,7 @@ const Footer = () => {
                 <div className="footer-content">
                     <div className="footer-section footer-brand">
                         <div className="footer-logo">
-                            <img src="./logo.png" alt="Aionion Advisory" className="company-logo-footer" />
+                            <img src="/logo.png" alt="Aionion Advisory" className="company-logo-footer" />
                             <span className="footer-brand-name">
                                 <span className="footer-brand-aionion">Aionion</span>
                                 <span className="footer-brand-advisory">Advisory</span>

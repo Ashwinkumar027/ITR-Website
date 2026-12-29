@@ -21,7 +21,7 @@ const Navbar = () => {
             <div className="container">
                 <div className="nav-content">
                     <div className="logo">
-                        <img src="./logo.png" alt="Aionion Advisory" className="company-logo" />
+                        <img src="/logo.png" alt="Aionion Advisory" className="company-logo" />
                         <span className="brand-name">
                             <span className="brand-aionion">Aionion</span>
                             <span className="brand-advisory">Advisory</span>
