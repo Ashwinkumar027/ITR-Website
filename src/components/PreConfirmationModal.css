@@ -234,3 +234,33 @@
     opacity: 0.6;
     cursor: not-allowed;
 }
+
+
+/* T33 Mobile Responsiveness Pass for Review Modal */
+@media (max-width: 640px) {
+    .modal-backdrop {
+        padding: 12px;
+        align-items: flex-end;
+    }
+
+    .modal-card {
+        max-height: 90vh;
+        width: 100%;
+        border-radius: 16px 16px 10px 10px;
+    }
+
+    .review-grid {
+        grid-template-columns: 1fr !important;
+    }
+
+    .modal-footer {
+        flex-direction: column-reverse;
+        gap: 10px;
+    }
+
+    .btn-modal-primary,
+    .btn-modal-secondary {
+        width: 100%;
+        min-height: 46px;
+    }
+}

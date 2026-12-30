@@ -27,6 +27,10 @@ import GSTRegistrationForm from './pages/GSTRegistrationForm';
 import GSTReturnFilingForm from './pages/GSTReturnFilingForm';
 import CompanyRegistrationForm from './pages/CompanyRegistrationForm';
 import TaxAdvisoryForm from './pages/TaxAdvisoryForm';
+import BookkeepingForm from './pages/BookkeepingForm';
+import LitigationSupportForm from './pages/LitigationSupportForm';
+import StatutoryComplianceForm from './pages/StatutoryComplianceForm';
+import OtherServicesForm from './pages/OtherServicesForm';
 
 /**
  * AppContent handles the conditional rendering of Navbar/Footer
@@ -66,6 +70,14 @@ const AppContent = () => {
                 <Route path="/company-registration" element={<CompanyRegistrationForm />} />
                 <Route path="/services/tax-advisory" element={<TaxAdvisoryForm />} />
                 <Route path="/tax-advisory" element={<TaxAdvisoryForm />} />
+                <Route path="/services/bookkeeping" element={<BookkeepingForm />} />
+                <Route path="/bookkeeping" element={<BookkeepingForm />} />
+                <Route path="/services/litigation-support" element={<LitigationSupportForm />} />
+                <Route path="/litigation-support" element={<LitigationSupportForm />} />
+                <Route path="/services/statutory-compliance" element={<StatutoryComplianceForm />} />
+                <Route path="/statutory-compliance" element={<StatutoryComplianceForm />} />
+                <Route path="/services/other-services" element={<OtherServicesForm />} />
+                <Route path="/other-services" element={<OtherServicesForm />} />
 
                 {/* ITR Filing Routes - Integrated */}
                 <Route path="/itr-filing" element={<Section1 />} />

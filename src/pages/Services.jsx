@@ -107,43 +107,47 @@ const Services = () => {
                         </div>
 
                         {/* 8. Book Keeping Services */}
-                        <div className="catalog-action-card">
+                        <div className="catalog-action-card highlighted">
+                            <div className="card-top-tag new-tag">New Service</div>
                             <div className="catalog-icon">📚</div>
                             <h3>Book Keeping & Accounting</h3>
                             <p>Day-to-day transaction ledger entry, bank reconciliations, accounts payable/receivable, and P&L reporting.</p>
-                            <a href="https://wa.me/919446416175?text=Hi%2C%20I%20am%20interested%20in%20Book%20Keeping" target="_blank" rel="noopener noreferrer" className="btn-catalog-action secondary">
-                                Inquire on WhatsApp →
-                            </a>
+                            <Link to="/services/bookkeeping" className="btn-catalog-action accent">
+                                Request Bookkeeping →
+                            </Link>
                         </div>
 
                         {/* 9. Litigation Support */}
-                        <div className="catalog-action-card">
+                        <div className="catalog-action-card highlighted">
+                            <div className="card-top-tag new-tag">New Service</div>
                             <div className="catalog-icon">⚖️</div>
                             <h3>Litigation & Scrutiny Support</h3>
                             <p>Handling Income Tax notices (Section 143, 148), faceless assessment representations, and CIT appeals.</p>
-                            <a href="https://wa.me/919446416175?text=Hi%2C%20I%20am%20interested%20in%20Litigation%20Support" target="_blank" rel="noopener noreferrer" className="btn-catalog-action secondary">
-                                Inquire on WhatsApp →
-                            </a>
+                            <Link to="/services/litigation-support" className="btn-catalog-action accent">
+                                Upload Tax Notice →
+                            </Link>
                         </div>
 
                         {/* 10. Statutory Compliance */}
-                        <div className="catalog-action-card">
+                        <div className="catalog-action-card highlighted">
+                            <div className="card-top-tag new-tag">New Service</div>
                             <div className="catalog-icon">🛡️</div>
                             <h3>Statutory & ROC Compliance</h3>
                             <p>Annual ROC filings (MGT-7, AOC-4), director KYC, board resolutions, and mandatory statutory registrations.</p>
-                            <a href="https://wa.me/919446416175?text=Hi%2C%20I%20am%20interested%20in%20Statutory%20Compliance" target="_blank" rel="noopener noreferrer" className="btn-catalog-action secondary">
-                                Inquire on WhatsApp →
-                            </a>
+                            <Link to="/services/statutory-compliance" className="btn-catalog-action accent">
+                                Start Compliance Filing →
+                            </Link>
                         </div>
 
                         {/* 11. Other Services */}
-                        <div className="catalog-action-card">
+                        <div className="catalog-action-card highlighted">
+                            <div className="card-top-tag new-tag">New Service</div>
                             <div className="catalog-icon">✨</div>
                             <h3>Other Financial Services</h3>
                             <p>Custom advisory, financial modeling, MSME/Udyam registration, and specialized certification services.</p>
-                            <a href="https://wa.me/919446416175?text=Hi%2C%20I%20am%20interested%20in%20Other%20Services" target="_blank" rel="noopener noreferrer" className="btn-catalog-action secondary">
-                                Inquire on WhatsApp →
-                            </a>
+                            <Link to="/services/other-services" className="btn-catalog-action accent">
+                                Submit Enquiry →
+                            </Link>
                         </div>
                     </div>
                 </div>
