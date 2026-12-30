@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import FeeCalculatorWidget from '../components/FeeCalculatorWidget';
 import './Services.css';
 
 const Services = () => {
@@ -27,6 +28,8 @@ const Services = () => {
                             Direct CA-assisted registration, compliance, and tax advisory for trading firms and businesses.
                         </p>
                     </div>
+
+                    <FeeCalculatorWidget />
 
                     <div className="catalog-cards-grid">
                         {/* 1. ITR Filing */}

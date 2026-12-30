@@ -4,6 +4,7 @@ import RMBadge from "../components/RMBadge";
 import SalesRMSearch from "../components/SalesRMSearch";
 import PreConfirmationModal from "../components/PreConfirmationModal";
 import FileUploadWithPreview from "../components/FileUploadWithPreview";
+import MaskedPANLookup from "../components/MaskedPANLookup";
 import { API_BASE_URL } from "../api";
 import "./HUFForm.css";
 
@@ -147,6 +148,7 @@ export default function GSTRegistrationForm() {
                 <label>PAN Number *</label>
                 <input name="pan_number" maxLength={10} placeholder="ABCDE1234F" value={form.pan_number} onChange={handleChange} required />
               </div>
+              <MaskedPANLookup panNumber={form.pan_number} />
               <div className="huf-input-group">
                 <label>Business State *</label>
                 <select name="business_state" value={form.business_state} onChange={handleChange}>

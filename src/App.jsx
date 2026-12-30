@@ -6,6 +6,7 @@ import Home from './pages/Home';
 import Services from './pages/Services';
 import WhatsAppSupport from './components/WhatsAppSupport';
 import { FormProvider } from './context/FormContext';
+import { initAnalytics } from './utils/analytics';
 import './ITRForm.css';
 
 // ITR Form Sections
@@ -40,6 +41,7 @@ const AppContent = () => {
     const location = useLocation();
 
     useEffect(() => {
+        initAnalytics();
         window.scrollTo(0, 0);
     }, [location.pathname]);
 
